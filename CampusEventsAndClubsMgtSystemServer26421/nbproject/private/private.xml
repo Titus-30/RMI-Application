@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/dao/ClubDAO.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/serviceImplementation/EventAttendanceServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/dao/EventAttendanceDAO.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/model/EventAttendance.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/dao/EventDAO.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/hibernate.cfg.xml</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/serviceImplementation/ClubServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/MembershipService.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/implementation/MembershipServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/dao/HibernateUtil.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/model/Membership.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/serviceImplementation/EventServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/implementation/EventAttendanceServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/EventAttendanceService.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/util/EmailService.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/model/User.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/EventService.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/serviceImplementation/MembershipServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/dao/MembershipDAO.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/model/UserProfile.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/model/Event.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/util/HibernateUtil.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/controller/Server.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/UserService.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/dao/UserDAO.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/serviceImplementation/UserServiceImpl.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/service/ClubService.java</file>
+            <file>file:/C:/Users/PC/OneDrive/Pictures/Documents/NetBeansProjects/CampusEventsAndClubsMgtSystemServer26421/src/model/Club.java</file>
+        </group>
+    </open-files>
+</project-private>
